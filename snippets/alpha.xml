@@ -25,7 +25,7 @@
   <project path="external/tigervnc" name="external_tigervnc" remote="alpha" />
 
   <project path="frameworks/av" name="frameworks_av" groups="pdk" remote="extended" revision="refs/heads/alpha-13-extended" />
-  <project path="frameworks/base" name="frameworks_base" groups="pdk-cw-fs,pdk-fs" remote="extended" revision="refs/heads/alpha-13-extended" />
+  <project path="frameworks/base" name="android_frameworks_base" groups="pdk-cw-fs,pdk-fs" remote="extended" revision="refs/heads/alpha-13-extended" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="extended" revision="refs/heads/alpha-13-extended" />
   <project path="frameworks/native" name="frameworks_native" groups="pdk" remote="extended" revision="refs/heads/alpha-13-extended" />
   <!--<project path="frameworks/opt/telephony" name="frameworks_opt_telephony" groups="pdk" remote="alpha" />-->
