@@ -32,10 +32,6 @@
            sync-j="4"
            revision="refs/heads/13.0" />
 
-  <remote name="pixel"
-          fetch="https://github.com/PixelExperience"
-          revision="thirteen"
-          review="gerrit.pixelexperience.org" />
 
   <remote name="alpha"
           fetch="https://github.com/alphadroid-project"
@@ -1160,6 +1156,5 @@
   <include name="snippets/crdroid.xml" />
   <include name="snippets/lineage.xml" />
   <include name="snippets/alpha.xml" />
-  <!--<include name="snippets/pixel.xml" />-->
-  <include name="snippets/pixel-caf.xml" />
+  <include name="snippets/asus.xml" />
 </manifest>
