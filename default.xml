@@ -1158,4 +1158,5 @@
   <include name="snippets/lineage.xml" />
   <include name="snippets/alpha.xml" />
   <include name="snippets/asus.xml" />
+  <include name="snippets/markw.xml" />
 </manifest>

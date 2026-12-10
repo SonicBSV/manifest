@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/xiaomi/markw" name="android_device_xiaomi_markw-4.9" remote="extended" revision="refs/heads/arena/cfad0331-android-device-xiaomi-markw-4" />
+  <project path="kernel/xiaomi/markw" name="android_kernel_xiaomi_markw-4.9" remote="extended" revision="refs/heads/master" />
+  <project path="vendor/xiaomi" name="proprietary_vendor_xiaomi-4.9" remote="extended" revision="refs/heads/lineage-20.0" />
+</manifest>
